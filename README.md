@@ -1,5 +1,7 @@
 # Simple API Pricing Calculator
 
+中文说明：[`README.zh-CN.md`](README.zh-CN.md)
+
 A small open-source calculator for estimating the price of a paid API from usage cost, payment fees, refunds, free-tier subsidy, and target margin.
 
 I built this because pricing an API is easy to hand-wave and surprisingly easy to get wrong. A plan that looks fine at average usage can lose money when a few customers hit the included quota, send longer AI outputs, retry aggressively, or use a free tier more than expected.
@@ -122,4 +124,3 @@ If you cannot explain the price with a short example invoice, the pricing model 
 ## License
 
 MIT
-
